@@ -1,0 +1,4 @@
+{
+  "name": "n8n Sheets CRUD",
+  "description": "A secure and stable React application to manage Google Sheets tasks via n8n webhooks."
+}
